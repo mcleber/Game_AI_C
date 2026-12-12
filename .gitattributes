@@ -1,7 +1,11 @@
+# -------------------------
 # Normalize line endings to LF in the repository
+# -------------------------
 * text=auto eol=lf
 
+# -------------------------
 # Source and text files
+# -------------------------
 *.c           text diff=cpp
 *.h           text diff=cpp
 *.md          text
@@ -11,7 +15,9 @@
 *.gdextension text
 Makefile      text
 
+# -------------------------
 # Binary files
+# -------------------------
 *.png         binary
 *.jpg         binary
 *.so          binary

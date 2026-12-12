@@ -1,19 +1,34 @@
+# -------------------------
+# Editors and system files
+# -------------------------
+.vscode/*
+!.vscode/c_cpp_properties.json
+*.swp
+.DS_Store
+
+# -------------------------
+# Folders and files
+# -------------------------
+bkp/
+
+# -------------------------
 # Build output
+# -------------------------
 build/
 *.o
 *.a
 *.so
 
+# -------------------------
 # Files generated from the local Godot installation (Godot, MIT license)
+# -------------------------
 godot/extension/src/gdextension_interface.h
 extension_api.json
 
+# -------------------------
 # Godot cache and compiled extension
+# -------------------------
 godot/project/.godot/
 godot/project/bin/
 
-# Editors and system files
-.vscode/*
-!.vscode/c_cpp_properties.json
-*.swp
-.DS_Store
+
