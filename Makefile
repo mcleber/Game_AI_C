@@ -1,4 +1,5 @@
 # Makefile - builds the Game AI library, its tests, demos and the Godot extension.
+# Requires GCC 14 or later (C23 support).
 #
 #   make            build the library, tests and demos
 #   make test       build and run all tests
@@ -7,7 +8,7 @@
 #   make clean      remove everything that was built
 
 CC      := gcc
-CFLAGS  := -std=c11 -Wall -Wextra -Wpedantic -O2 -g -Icore/include
+CFLAGS  := -std=c23 -Wall -Wextra -Wpedantic -O2 -g -Icore/include
 LDLIBS  := -lm
 
 BUILD   := build
