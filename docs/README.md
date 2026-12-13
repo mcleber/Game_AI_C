@@ -2,6 +2,8 @@
 
 # Documentation
 
+[← Back to README](../README.md)
+
 Each document describes the design of a module: concepts, interface, expected behavior and expected output.
 
 ## Contents

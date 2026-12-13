@@ -2,6 +2,8 @@
 
 # Architecture
 
+[← Back to README](../README.md)
+
 ## Contents
 
 - [Repository layout](#repository-layout)

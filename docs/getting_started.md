@@ -2,6 +2,8 @@
 
 # Getting started
 
+[← Back to README](../README.md)
+
 ## Contents
 
 - [Requirements](#requirements)
