@@ -1,7 +1,7 @@
 # -------------------------
 # Editors and system files
 # -------------------------
-.vscode/*
+.vscode/
 !.vscode/c_cpp_properties.json
 *.swp
 .DS_Store

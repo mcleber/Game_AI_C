@@ -3,7 +3,7 @@
 # Game AI in C
 
 ![Platform](https://img.shields.io/badge/Platform-Ubuntu%2026.04-E95420?logo=ubuntu&logoColor=white)
-![Engine](https://img.shields.io/badge/Engine-Godot%204.7-478CBF?logo=godotengine&logoColor=white)
+![Engine](https://img.shields.io/badge/Engine-Godot%204.8-478CBF?logo=godotengine&logoColor=white)
 ![IDE](https://img.shields.io/badge/IDE-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-C23-A8B9CC?logo=c&logoColor=white)
 ![Compiler](https://img.shields.io/badge/Compiler-GCC%2014%2B-555555?logo=gnu&logoColor=white)
