@@ -2,6 +2,8 @@
 
 # Architecture
 
+[← Back to documentation index](README.md) 
+
 [← Back to README](../README.md)
 
 ## Contents
@@ -75,5 +77,7 @@ Compiler options: `-std=c23` selects the C standard; `-Wall -Wextra -Wpedantic` 
 ---
 
 [↑ Back to top](#top)
+
+[← Back to documentation index](README.md) 
 
 [← Back to README](../README.md)

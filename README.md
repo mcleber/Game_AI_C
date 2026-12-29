@@ -44,22 +44,13 @@ The `Makefile` finds new source files automatically: files added to `core/src/`,
 
 ## Documents
 
+## Documents
+
+All project documents are listed in the documentation index.
+
 | Document | Content |
 |---|---|
-| [Documentation index](docs/README.md) | List of all documents |
-| [Getting started](docs/getting_started.md) | Requirements, build, tests, demos, Godot demo |
-| [Architecture](docs/architecture.md) | Layout, conventions, C23 features, build system, tests |
-| [Vectors](docs/vec2.md) | `vec2` |
-| [Random numbers](docs/rng.md) | `rng` |
-| [Finite state machine](docs/fsm.md) | `fsm` |
-| [Steering behaviors](docs/steering.md) | `steering` |
-| [Path finding](docs/pathfinding.md) | `grid`, `astar` |
-| [Behavior tree](docs/behavior_tree.md) | `bt` |
-| [Utility AI](docs/utility_ai.md) | `utility` |
-| [Neural network](docs/neural_network.md) | `nn` |
-| [Neuroevolution](docs/neuroevolution.md) | `evolve` and the Pong demo |
-| [GDExtension bridge](docs/godot_extension.md) | How the library is exposed to Godot |
-| [Godot nodes](docs/godot_nodes.md) | Node reference and demo project |
+| [Documentation index](docs/README.md) | Getting started, architecture, library modules and Godot integration |
 
 ## Repository structure
 
@@ -71,16 +62,23 @@ Game_AI_C/
 ├── core/
 │   ├── include/gameai/            public headers
 │   └── src/                       implementations
+│
 ├── tests/                         test programs
+│
 ├── demos/                         terminal demos
+│
 ├── godot/
 │   ├── extension/src/             GDExtension bridge
 │   └── project/                   Godot demo project
+│
 ├── docs/                          documentation
+│
 ├── Makefile
+│
 ├── .editorconfig
 ├── .gitattributes
 ├── .gitignore
+│
 ├── LICENSE
 └── README.md
 ```

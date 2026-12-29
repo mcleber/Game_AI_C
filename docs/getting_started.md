@@ -2,6 +2,8 @@
 
 # Getting started
 
+[← Back to documentation index](README.md) 
+
 [← Back to README](../README.md)
 
 ## Contents
@@ -124,4 +126,6 @@ In the tests performed for this project with Godot 4.7.2, the first import of a 
 
 [↑ Back to top](#top)
 
-[← Back to README](../README.md)
+[← Back to documentation index](README.md) 
+
+[← Back to main README](../README.md)
