@@ -37,7 +37,7 @@ Each document describes the design of a module: concepts, interface, expected be
 
 | Document | Content |
 |---|---|
-| [GDExtension bridge](godot_extension.md) | How the C library is exposed to Godot 4.7 |
+| [GDExtension bridge](godot_extension.md) | How the C library is exposed to Godot 4.8 |
 | [Godot nodes](godot_nodes.md) | `SteeringAgent2D`, `GuardAgent2D` and the demo project |
 
 ---

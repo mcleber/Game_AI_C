@@ -13,7 +13,7 @@
 - [Building and testing the library](#building-and-testing-the-library)
 - [Running the demos](#running-the-demos)
 - [Building and running the Godot demo](#building-and-running-the-godot-demo)
-- [Known issue: first import in Godot 4.7.2](#known-issue-first-import-in-godot-472)
+- [Known issue: first import in Godot](#known-issue-first-import-in-godot)
 - [Editor setup](#editor-setup)
 
 ## Requirements
@@ -22,7 +22,7 @@
 |---|---|---|
 | GCC (GNU C compiler) | 14 or later | C23 support (`-std=c23`) |
 | GNU make | any recent | Runs the build rules in the `Makefile` |
-| Godot | 4.7 or later, standard build | Godot extension and demo project only |
+| Godot | 4.8 or later, standard build | Godot extension and demo project only |
 
 C23 is the informal name of ISO/IEC 9899:2024, the current edition of the C standard.
 
@@ -38,14 +38,14 @@ gcc --version
 
 The first line printed by `gcc --version` must show version 14 or later.
 
-Godot is distributed as a single executable. The standard (not ".NET") Linux x86_64 build is available at <https://godotengine.org/download/linux>. The commands below install version 4.7.2 into `~/Programs/godot` and create the command `godot` in `~/.local/bin`, a folder that Ubuntu adds to the command search path (`PATH`) once it exists:
+Godot is distributed as a single executable. The standard (not ".NET") Linux x86_64 build is available at <https://godotengine.org/download/linux>. The commands below install version 4.8 into `~/Programs/godot` and create the command `godot` in `~/.local/bin`, a folder that Ubuntu adds to the command search path (`PATH`) once it exists:
 
 ```bash
 mkdir -p ~/Programs/godot
-unzip ~/Downloads/Godot_v4.7.2-stable_linux.x86_64.zip -d ~/Programs/godot
-chmod +x ~/Programs/godot/Godot_v4.7.2-stable_linux.x86_64
+unzip ~/Downloads/Godot_v4.8-stable_linux.x86_64.zip -d ~/Programs/godot
+chmod +x ~/Programs/godot/Godot_v4.8-stable_linux.x86_64
 mkdir -p ~/.local/bin
-ln -s ~/Programs/godot/Godot_v4.7.2-stable_linux.x86_64 ~/.local/bin/godot
+ln -s ~/Programs/godot/Godot_v4.8-stable_linux.x86_64 ~/.local/bin/godot
 godot --version
 ```
 
@@ -114,9 +114,9 @@ godot --headless --fixed-fps 60 --path godot/project -- --selftest
 
 The last line of the output must be `SELFTEST PASSED`.
 
-## Known issue: first import in Godot 4.7.2
+## Known issue: first import in Godot
 
-In the tests performed for this project with Godot 4.7.2, the first import of a project that contains a GDExtension registering classes ends with `Aborted` (exit code 134) after the import has finished. The same behavior was reproduced with a minimal class registered as in the official Godot "GDExtension C example", so it is not specific to this code. The project cache is complete after that run, and every later run works normally. Closing the editor after the first time it opens the project may likewise end with a crash.
+In the tests performed for this project with Godot 4.7.2 and Godot 4.8, the first import of a project that contains a GDExtension registering classes ends with `Aborted` (exit code 134) after the import has finished. The same behavior was reproduced with a minimal class registered as in the official Godot "GDExtension C example", so it is not specific to this code. The project cache is complete after that run, and every later run works normally. Closing the editor after the first time it opens the project may likewise end with a crash.
 
 ## Editor setup
 

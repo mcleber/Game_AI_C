@@ -44,8 +44,6 @@ The `Makefile` finds new source files automatically: files added to `core/src/`,
 
 ## Documents
 
-## Documents
-
 All project documents are listed in the documentation index.
 
 | Document | Content |
@@ -98,7 +96,7 @@ Distributed under the MIT License. See [LICENSE](LICENSE).
 - J. H. Holland, "Adaptation in Natural and Artificial Systems", University of Michigan Press, Ann Arbor, 1975.
 - G. Marsaglia, "Xorshift RNGs", Journal of Statistical Software, vol. 8, no. 14, 2003. DOI 10.18637/jss.v008.i14.
 - G. E. P. Box and M. E. Muller, "A Note on the Generation of Random Normal Deviates", The Annals of Mathematical Statistics, vol. 29, no. 2, pp. 610–611, 1958. DOI 10.1214/aoms/1177706645.
-- Godot Engine documentation, "GDExtension C example" (CC BY 3.0): reference for the structure of the GDExtension bridge. The code in this repository is original and targets the Godot 4.7 interface.
+- Godot Engine documentation, "GDExtension C example" (CC BY 3.0): reference for the structure of the GDExtension bridge. The code in this repository is original and targets the Godot 4.8 interface.
 
 ---
 
